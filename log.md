@@ -9,3 +9,5 @@ Steve Bourne
 - when # then its sudo
 - $ is user
 - ran date, cal, df -h, free -h
+- test
+- testing
