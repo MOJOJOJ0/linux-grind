@@ -9,5 +9,13 @@ Steve Bourne
 - when # then its sudo
 - $ is user
 - ran date, cal, df -h, free -h
-- test
-- testing
+## dec 1st, 2026
+### day 1
+- 3 layers
+	- user processes
+	- linux kernel
+	- hardware
+- kernel is software residing in memory tells the cpu where to look for the next task
+- processes aka the running programs that the kernel manages, make up the upper layer/level called the user space
+- kernel runs in kernel mode. user processes runs in user mode
+- code in kernel mode 
